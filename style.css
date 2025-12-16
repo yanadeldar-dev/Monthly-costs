@@ -1,0 +1,66 @@
+body {
+    background-image: url("https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(94, 97, 93, 0.9);
+    height: 200vh;
+}
+
+#header {
+    display: flex;
+    justify-content: center;
+}
+
+#container {
+    background-color: rgba(94, 97, 93, 0.493);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1200px;
+    height: 1300px;
+    border: none;
+    border-radius: 40px;
+    color: rgb(255, 255, 255);
+    
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Pathway Extreme', sans-serif;
+    font-size: 20px;
+    margin: 20px;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Pathway Extreme', sans-serif;
+    color: #FFFF;
+    align-self: center;
+}
+
+
+#btn {
+    background-color: #FFFF;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+    font-family: 'Pathway Extreme', sans-serif;
+}
+
+
+#showTotalAmountToPay {
+    display: flex;
+    justify-content: center;
+}
+
+#billSplit, #totalTip, #totalAmount {
+    font-family: 'Pathway Extreme', sans-serif;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Pathway+Extreme:ital,wght@1,300&display=swap" rel="stylesheet">
+   </head>
+   <body>
+
+      <div id="header">
+      <div id="container">
+         <h1>Calculating monthly expenses</h1>
+         <form>
+            <p>INCOME per month:</p>
+            <span>€
+            <input type="text" id="income" placeholder="Write the income">
+        </span>
+            <p>EXPENSES per month:</p>
+            <p>Rental of property:</p>
+            <span>€
+               <input type="text" id="rental" placeholder="Write the price">
+            </span>
+            <p>Other housing expenses:</p>
+            <span>€
+               <input type="text" id="housing" placeholder="Wi-Fi, Heating">
+            </span>
+            <p>Products and household chemicals:</p>
+            <span>€
+               <input type="text" id="products" placeholder="Write the price">
+            </span>
+             <p>Medical insurance:</p>
+            <span>€
+               <input type="text" id="med" placeholder="Write the price">
+            </span>
+              <p>Gym:</p>
+            <span>€
+               <input type="text" id="gym" placeholder="Write the price">
+            </span>
+             <p>Beauty procedures:</p>
+            <span>€
+               <input type="text" id="beauty" placeholder="Write the price">
+            </span>
+            <p>Children's education:</p>
+            <span>€
+               <input type="text" id="kids" placeholder="Write the price">
+            </span>
+
+            <button id="btn">Calculate</button>
+         </form>
+
+         <div id="showTotalAmountToPay">
+         <div id="billSplit">
+            <p>General expenses</p>
+            <span>€</span>
+            <span id="expenses"></span>
+         </div>
+
+         <div id="totalTip">
+            <p>Residual amount</p>
+            <span>€</span>
+            <span id="residual"></span>
+         </div>
+
+         <div id="totalAmount">
+            <p>Expenses for children</p>
+            <span>€</span>
+            <span id="children"></span>
+         </div>
+         </div>
+      </div>
+      </div>
+      
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+      <script src="script.js"></script>
+   </body>
+</html>
